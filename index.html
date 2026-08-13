@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07172b">
+  <meta name="description" content="面向四至六年级的 if else 情景小剧场">
+  <link rel="icon" href="data:,">
+  <title>老师的周末约会计划｜分支情景小剧场</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="theater" id="theater">
+    <div class="scene-bg" id="sceneBg" aria-hidden="true"></div>
+    <div class="scene-shade" id="sceneShade" aria-hidden="true"></div>
+    <div class="pixel-noise" aria-hidden="true"></div>
+
+    <section class="stage" aria-live="polite" aria-atomic="true">
+      <div class="story-panel" id="storyPanel">
+        <h1 id="question">今天，要不要带伞？</h1>
+        <div class="question-rule" aria-hidden="true"><i></i><span></span><i></i></div>
+        <div class="branch-list" id="branchList" aria-label="不同情况对应的安排" hidden></div>
+        <div class="summary-flow" id="summaryFlow" hidden></div>
+      </div>
+    </section>
+
+    <div class="scene-controls">
+      <button class="nav-button" id="backButton" type="button" aria-label="上一幕" disabled>
+        <span aria-hidden="true">←</span>
+      </button>
+      <div class="progress-dots" id="progressDots" aria-label="剧情进度"></div>
+      <button class="nav-button nav-next" id="nextButton" type="button" aria-label="下一幕">
+        <span aria-hidden="true">→</span>
+      </button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
